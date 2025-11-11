@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81cbcedae143b47b1b64ea24fefd4c42, type: 3}
+  m_Name: MazeObject
+  m_EditorClassIdentifier: 
+  CellLengthCount: 30
+  CellWidthCount: 30
+  WallWidth: 7
+  WallHeightOffset: 3
+  RoofHeightOffset: 6
+  WallRemovalProbability: 0.08
+  WallPrefab: {fileID: 6399637949396828467, guid: 2a0e9ac8c10174c78968d9873cb0678a,
+    type: 3}
+  RoofTile: {fileID: 4831723015959721951, guid: f9ae6ec80205a4ab6b4d2747d748b8bc,
+    type: 3}
+  IsMazeGenerated: 1
